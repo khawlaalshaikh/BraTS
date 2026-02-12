@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+nilearn
+nibabel
+SimpleITK
+opencv-python
+imageio
+tensorflow
+torch
+torchvision
+torchio
+tqdm
+ipython
